@@ -1,7 +1,7 @@
 /* ==========================================================================
    Portfolio Stylesheet (Mobile-First)
    ========================================================================== */
-
+/* 1. Tokens (custom properties) */
 :root {
   --bg-page: #f8fafc;
   --bg-surface: #ffffff;
@@ -26,13 +26,13 @@
   --radius-md: 10px;
   --shadow-card: 0 2px 8px rgba(15, 23, 42, 0.08);
 }
-
+/* 2. Reset */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
-
+/* 3. Base element styles */
 body {
   margin: 0;
   font-family: var(--font-sans);
@@ -59,6 +59,7 @@ a:focus-visible {
 }
 
 /* Layout Containers & Sections */
+/* 4. Layout: containers, header, footer, page layouts */
 .container {
   width: 100%;
   max-width: var(--container-max);
@@ -69,7 +70,7 @@ a:focus-visible {
 .page-section {
   padding-block: var(--space-lg);
 }
-
+/* 5. Components: buttons, cards, forms, nav */
 /* Header & Navigation */
 .site-header .container {
   display: flex;
@@ -97,7 +98,6 @@ a:focus-visible {
   background-color: #14532d;
   color: #ffffff;
 }
-
 .main-nav ul {
   display: flex;
   flex-wrap: wrap;
@@ -106,7 +106,6 @@ a:focus-visible {
   margin: 0;
   padding: 0;
 }
-
 .site-header a,
 .main-nav a,
 .main-nav a:link,
@@ -278,46 +277,41 @@ button[type="submit"]:focus-visible {
   color: #e2e8f0;
   font-size: 0.9rem;
 }
-
+/* 7. Media queries, smallest to largest */
 /* Tablet & Desktop Enhancements */
-@media (min-width: 768px) {
-  .container {
-    padding-inline: var(--space-lg);
-  }
-
-  .page-section {
-    padding-block: var(--space-xl);
-  }
-
-  h1 {
-    font-size: 2.25rem;
-  }
-
-  .project-card,
-  form {
-    padding: var(--space-lg);
-  }
-}
 /* Sticky footer across pages */
 body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
 }
-
 main {
   flex: 1;
 }
-
-/* Project cards with bottom-aligned buttons */
-.project-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem;
+/* 8. prefers-reduced-motion and print */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+    scroll-behavior: auto;
+  }
 }
 
-.project-card {
-  background-color: var(--bg-surface);
+@media print {
+  .site-header,
+  .main-nav,
+  nav {
+    display: none;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #000000;
+  }
+}
   border: 1px solid var(--border-color);
   flex: 1 1 18rem;
   min-width: 0;
@@ -388,4 +382,51 @@ body {
   object-position: 50% 20%;
   display: block;
   border-radius: var(--radius-md, 0.5rem);
+}
+/* Breakpoints: md = 48rem (768px) */
+
+.with-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.with-sidebar__main {
+  min-width: 0;
+}
+
+@media (min-width: 48rem) {
+  .with-sidebar {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .with-sidebar__main {
+    flex: 1;
+  }
+
+  .with-sidebar__aside {
+    flex: 0 0 16rem;
+  }
+}
+@media print {
+  header,
+  nav,
+  .main-nav,
+  .whatsapp-btn,
+  a[href*="wa.me"],
+  a[href*="whatsapp.com"],
+  form {
+    display: none;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  .card {
+    box-shadow: none;
+    break-inside: avoid;
+  }
 }

@@ -1,79 +1,123 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Personal portfolio of Peter Kebaso Gichana — bridging data analytics, AI, financial modeling, energy management, construction, and Dupern agricultural operations."
-    />
-    <title>
-      Home | Peter Kebaso Gichana — Dupern &amp; Analytics Portfolio
-    </title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Peter K. Gichana — Portfolio</title>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <header class="site-header">
-      <div class="container">
-        <nav class="main-nav" aria-label="Primary Navigation">
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="contact.html">Contact</a></li>
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Peter K. Gichana</a>
+        <nav aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li>
+              <a class="nav-link" href="index.html" aria-current="page">Home</a>
+            </li>
+            <li><a class="nav-link" href="about.html">About</a></li>
+            <li><a class="nav-link" href="projects.html">Projects</a></li>
+            <li><a class="nav-link" href="contact.html">Contact</a></li>
           </ul>
         </nav>
       </div>
     </header>
 
-    <main class="container page-section">
-      <h1>Peter Kebaso Gichana</h1>
-      <p>
-        Welcome to my personal portfolio and the digital hub for
-        <strong>Dupern</strong>. I specialize in turning complex operational
-        data into measurable efficiency across
-        <em
-          >agribusiness, public energy infrastructure, finance, and
-          construction</em
-        >.
-      </p>
+    <main id="main-content" class="site-main">
+      <div class="container">
+        <section class="hero" aria-labelledby="hero-heading">
+          <div class="hero-inner">
+            <h1 id="hero-heading" class="hero-title">
+              Responsive web interfaces built mobile-first.
+            </h1>
+            <p class="hero-lead">
+              I design and build clean, accessible layouts using semantic HTML,
+              CSS Grid, and Flexbox that adapt smoothly from phones to wide
+              desktop screens.
+            </p>
+            <div class="button-group">
+              <a class="btn btn-primary" href="projects.html">View Projects</a>
+              <a class="btn btn-secondary" href="contact.html">Get in Touch</a>
+            </div>
+          </div>
+        </section>
 
-      <figure>
-        <img
-          src="images/profile.jpeg"
-          alt="Formal portrait headshot of Peter Kebaso Gichana in a dark suit, black tie, and burgundy shirt"
-          class="hero-image"
-        />
-      </figure>
+        <section class="highlights" aria-labelledby="featured-heading">
+          <h2 id="featured-heading" class="section-heading">Featured Work</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <img
+                class="project-media"
+                src="images/project-kitchen.jpg"
+                alt="Mama Njeri's Kitchen responsive restaurant website preview"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3 class="project-title">Mama Njeri's Kitchen</h3>
+                <p class="project-desc">
+                  Mobile-first restaurant site using named grid areas, fluid
+                  auto-fit grids, and Flexbox cards.
+                </p>
+                <p class="project-meta">HTML5 · CSS Grid · Flexbox</p>
+                <div class="project-actions">
+                  <a class="btn btn-primary" href="projects.html"
+                    >Explore Project</a
+                  >
+                </div>
+              </div>
+            </article>
 
-      <h2>Core Domains</h2>
-      <ul>
-        <li>
-          <strong>Data Analytics &amp; AI:</strong> Python, Pandas, Power BI,
-          and automated reporting pipelines.
-        </li>
-        <li>
-          <strong>Financial &amp; Project Management:</strong> Investment
-          analysis, budgeting, and general construction oversight.
-        </li>
-        <li>
-          <strong>Energy &amp; Agribusiness:</strong> Sustainable county energy
-          systems and <em>Dupern Farms</em> livestock operations.
-        </li>
-      </ul>
-
-      <p>
-        Explore my
-        <a href="projects.html">featured technical and operational projects</a>
-        or <a href="contact.html">get in touch to collaborate</a>.
-      </p>
+            <article class="project-card">
+              <img
+                class="project-media"
+                src="images/project-energy.jpg"
+                alt="Clean energy and data summary dashboard layout preview"
+                loading="lazy"
+              />
+              <div class="project-body">
+                <h3 class="project-title">Energy &amp; Analytics Notes</h3>
+                <p class="project-desc">
+                  Structured report layout focused on clear hierarchy, readable
+                  spacing, and keyboard accessibility.
+                </p>
+                <p class="project-meta">Semantic HTML · Responsive CSS</p>
+                <div class="project-actions">
+                  <a class="btn btn-primary" href="projects.html"
+                    >Explore Project</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
     </main>
 
     <footer class="site-footer">
-      <div class="container">
-        <p>
-          &copy; 2026 Peter Kebaso Gichana | Dupern Operations &amp; Analytics
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          &copy; 2026 Peter K. Gichana. All rights reserved.
         </p>
+        <ul class="footer-links" aria-label="Social and profile links">
+          <li>
+            <a
+              href="https://github.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn</a
+            >
+          </li>
+        </ul>
       </div>
     </footer>
   </body>

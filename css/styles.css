@@ -406,10 +406,14 @@ form {
 
 .with-sidebar__main {
   flex: 1;
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 .with-sidebar__aside {
   flex: 0 0 16rem;
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 @media (hover: hover) {
